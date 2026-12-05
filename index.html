@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Home - Highland Wheelhouse</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Highland Wheelhouse sells, services and hires bikes at Wilderness Forest in the Scottish Highlands.">
+    <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body>
+<div class="main-content">
+    <!-- Logo and navigation -->
+    <header>
+        <a href="index.html"><img src="images/logo.png" alt="Highland Wheelhouse home"></a>
+        <nav class="sideBySide">
+            <a href="index.html" class="active">Home</a>
+            <a href="bikes.html">Bikes</a>
+            <a href="bike-servicing.html">Bike Servicing</a>
+            <a href="bike-hire.html">Bike Hire</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Banner and introduction -->
+        <img class="banner" src="images/trail-ridge.jpg" alt="Mountain bikers on a Highland forest trail">
+        <section>
+            <h1>Highland Wheelhouse</h1>
+            <p>We sell, repair and hire bikes at Wilderness Forest in the Scottish Highlands.</p>
+            <p>Wilderness Forest has Green, Blue, Red and Black graded mountain bike trails and a multi-graded free-ride area. Fort Invers’ downhill and cross-country trails are a short hop away.</p>
+        </section>
+
+        <!-- Three monthly offers -->
+        <section>
+            <h2>This Month’s Offers</h2>
+            <div class="offers">
+            <div class="bike">
+                <img src="images/cannondale-synapse.jpg" alt="Cannondale Synapse Disc Tiagra (2024)">
+                <h3>Cannondale Synapse Disc Tiagra (2024)</h3>
+                <p><strong>£950.00</strong></p>
+                <p>A comfortable road bike with disc brakes for all-weather riding.</p>
+                <a href="bikes.html#cannondale-synapse">Bike details</a>
+            </div>
+            <div class="bike">
+                <img src="images/cube-attain.jpg" alt="Cube Attain Race Disc (2025)">
+                <h3>Cube Attain Race Disc (2025)</h3>
+                <p><strong>£1,099.00</strong></p>
+                <p>A lightweight road bike with comfortable geometry and reliable braking.</p>
+                <a href="bikes.html#cube-attain">Bike details</a>
+            </div>
+            <div class="bike">
+                <img src="images/trek-superfly.jpg" alt="Trek Superfly 5 (2025)">
+                <h3>Trek Superfly 5 (2025)</h3>
+                <p><strong>£775.00</strong></p>
+                <p>A hardtail mountain bike built for cross-country speed.</p>
+                <a href="bikes.html#trek-superfly">Bike details</a>
+            </div>
+            </div>
+        </section>
+
+        <!-- Newsletter and opening times -->
+        <section class="twoColumns">
+            <div>
+                <h2>Sign up to our newsletter</h2>
+                <p>Get monthly emails about offers and events.</p>
+                <form id="newsletterForm" action="https://httpbin.org/post" method="post">
+                    <label for="newsletterEmail">Email address</label>
+                    <input id="newsletterEmail" type="email" name="email" placeholder="Your email address">
+                    <button id="newsletterBtn" type="submit">Sign up</button>
+                    <p id="newsletterMessage" aria-live="polite"></p>
+                </form>
+            </div>
+            <div>
+                <h2>Opening Times</h2>
+                <p>Monday - Friday: 09:30 - 18:00</p>
+                <p>Saturday: 09:00 - 18:00</p>
+                <p>Sunday: 09:00 - 18:00</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contact button opens the enquiry form -->
+    <section class="contactButton">
+        <button id="myBtn" type="button">Contact Us</button>
+    </section>
+</div>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+* {
+    box-sizing: border-box;
+}
+
+/* Main layout */
+body{
+    max-width:1440px;
+    margin:auto;
+    background-color:#f6f3f0;
+    color:#383838;
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.5;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background-color:white;
+    padding:1% 2%;
+}
+
+header img{
+    width:140px;
+}
+
+section{
+    margin:2%;
+    padding:2%;
+    border:1px solid #989187;
+    border-radius:10px;
+}
+
+footer{
+    padding:2%;
+    background-color:white;
+    border-top:2px solid #2e574b;
+}
+
+footer img{
+    width:220px;
+    max-width:100%;
+}
+
+.social-links{
+    display:flex;
+    gap:12px;
+}
+
+.social-links img{
+    width:40px;
+    height:40px;
+    object-fit:contain;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+/* Text and links */
+h1, h2, h3{
+    color:#2e574b;
+}
+
+h1{
+    font-size:2rem;
+}
+
+a{
+    color:#2e574b;
+    overflow-wrap:anywhere;
+}
+
+a:hover{
+    color:#1b382f;
+    text-decoration-thickness:2px;
+}
+
+a:focus, button:focus, input:focus{
+    outline:3px solid #2e574b;
+}
+
+/* Navigation, offers and columns */
+.sideBySide{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.active{
+    font-weight:bold;
+}
+
+.banner{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.servicing-banner{
+    display:block;
+    width:100%;
+    max-height:320px;
+    margin:20px 0;
+    border-radius:8px;
+    object-fit:cover;
+}
+
+.offers{
+    display:flex;
+    justify-content:space-between;
+    gap:2%;
+}
+
+.bike{
+    width:32%;
+    padding:2%;
+    background-color:white;
+    border:1px solid #989187;
+    border-radius:10px;
+}
+
+.bike img{
+    width:100%;
+}
+
+.twoColumns{
+    display:flex;
+    justify-content:space-between;
+    gap:4%;
+}
+
+.twoColumns > div{
+    width:48%;
+}
+
+.contactButton, .gallery{
+    text-align:center;
+}
+
+/* One preview image, with more pictures available in the popup. */
+.galleryPhotos{
+    width:600px;
+    max-width:100%;
+    margin:auto;
+}
+
+.galleryPhotos img{
+    display:block;
+    width:100%;
+    height:auto;
+}
+
+/* Keep the photo navigation arrows visible on phones too. */
+.lightbox3-arrow{
+    display:flex;
+}
+
+/* Forms and the enquiry modal */
+button{
+    background-color:#d48424;
+    color:#383838;
+    border:1px solid #383838;
+    border-radius:5px;
+    padding:10px 15px;
+    font:inherit;
+    cursor:pointer;
+}
+
+label{
+    display:block;
+    margin-top:10px;
+}
+
+input{
+    width:100%;
+    padding:8px;
+    margin:5px 0 10px;
+    border:1px solid #989187;
+    font:inherit;
+}
+
+/* Popup layout from ModalsPractice. */
+.modal{
+    display:none;
+    position:fixed;
+    z-index:1;
+    padding-top:30px;
+    left:0;
+    top:0;
+    width:100%;
+    height:100%;
+    overflow:auto;
+    background-color:rgba(0,0,0,0.6);
+}
+
+.modal-content{
+    width:500px;
+    max-width:90%;
+    margin:2% auto;
+    padding:20px;
+    border:2px solid #2e574b;
+    border-radius:10px;
+    background-color:#f6f3f0;
+}
+
+.close{
+    display:block;
+    margin-left:auto;
+}
+
+/* Small screens */
+@media (max-width:700px){
+    header{
+        flex-direction:column;
+        padding:15px;
+    }
+
+    .sideBySide{
+        justify-content:center;
+        gap:10px 15px;
+        margin-top:15px;
+    }
+
+    .offers, .twoColumns{
+        flex-direction:column;
+    }
+
+    .bike, .twoColumns > div{
+        width:100%;
+        margin-bottom:15px;
+    }
+
+    section{
+        padding:4%;
+    }
+
+    .banner{
+        height:220px;
+    }
+}

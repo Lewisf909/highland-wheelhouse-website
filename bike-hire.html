@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Bike Hire - Highland Wheelhouse</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Bike hire prices, hire terms and an interactive gallery of Highland biking photos.">
+    <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body>
+    <!-- Logo and navigation -->
+    <header>
+        <a href="index.html"><img src="images/logo.png" alt="Highland Wheelhouse home"></a>
+        <nav class="sideBySide">
+            <a href="index.html">Home</a>
+            <a href="bikes.html">Bikes</a>
+            <a href="bike-servicing.html">Bike Servicing</a>
+            <a href="bike-hire.html" class="active">Bike Hire</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Bike Hire</h1>
+            <p>We have over 100 hire bikes, including full-suspension bikes, hardtails, children’s bikes and tagalongs.</p>
+            <div class="offers">
+                <div class="bike">
+                    <h2>Adult hardtail MTB</h2>
+                    <p>4 hours: £20</p>
+                    <p>Full day: £30</p>
+                </div>
+                <div class="bike">
+                    <h2>Adult road bike</h2>
+                    <p>4 hours: £18</p>
+                    <p>Full day: £25</p>
+                </div>
+                <div class="bike">
+                    <h2>Junior hardtail MTB</h2>
+                    <p>4 hours: £18</p>
+                    <p>Full day: £25</p>
+                </div>
+            </div>
+            <h2>Hire information</h2>
+            <ul>
+                <li>Bring a passport or driving licence and a credit card for the deposit.</li>
+                <li>An adult over 18 must sign for and supervise under-16s.</li>
+                <li>16 and 17-year-olds can ride unsupervised but cannot supervise under-16s.</li>
+                <li>Return or arrange collection of bikes by 17:00 or a second day will be charged.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Wilderness Forest trails</h2>
+            <p>Wilderness Forest in Fort Coe has Green, Blue, Red and Black graded trails, plus a free-ride area. Our staff know the trails and can advise on routes and current conditions.</p>
+            <p>Our shop at Unit 2 has bike hire, repairs, clothing and accessories.</p>
+        </section>
+
+        <!-- One preview photo opens the full gallery. -->
+        <section class="gallery">
+            <h2>Photo Gallery</h2>
+            <p>Click the photo to see more pictures.</p>
+            <div class="galleryPhotos">
+                <a href="images/gallery-autumn.jpg" data-lightbox="trails" data-title="Mountain biking in an autumn forest">
+                    <img src="images/gallery-autumn.jpg" alt="Mountain biking in an autumn forest">
+                </a>
+                <a href="images/gallery-forest.jpg" data-lightbox="trails" data-title="Riding a rocky forest trail" data-alt="Riding a rocky forest trail"></a>
+
+                <a href="images/gallery-mountain.jpg" data-lightbox="trails" data-title="A rider looking across the mountains" data-alt="A rider looking across the mountains"></a>
+
+                <a href="images/gallery-sunset.jpg" data-lightbox="trails" data-title="A mountain biker at sunset" data-alt="A mountain biker at sunset"></a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contact button opens the enquiry form -->
+    <section class="contactButton">
+        <button id="myBtn" type="button">Contact Us</button>
+    </section>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightbox3@1/dist/lightbox3.css">
+    <script src="https://cdn.jsdelivr.net/npm/lightbox3@1/dist/lightbox3.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
